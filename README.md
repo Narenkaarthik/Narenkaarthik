@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Naren Kaarthik 👋
+#  Naren Kaarthik
 
 ### Computer Science Student | AI/ML + Software Engineering
 
@@ -14,14 +14,14 @@ Building **AI/ML systems, software, and automation tools** for real-world proble
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-🎓 B.E. Computer Science Engineering @ **Chennai Institute of Technology**  
-🤖 Interested in **AI/ML, software engineering, and automation**  
-🔬 Researching **sensor reduction for rotating machinery fault diagnosis**  
-🧠 Experience building **RAG systems and AI agents** with Google ADK and Gemini  
-🌏 Former exchange student at **National Chung Cheng University, Taiwan**  
-⚙️ Interested in applying AI and software to **energy, industrial, and engineering systems**
+ B.E. Computer Science Engineering @ **Chennai Institute of Technology**  
+ Interested in **AI/ML, software engineering, and automation**  
+ Researching **sensor reduction for rotating machinery fault diagnosis**  
+ Experience building **RAG systems and AI agents** with Google ADK and Gemini  
+ Former exchange student at **National Chung Cheng University, Taiwan**  
+ Interested in applying AI and software to **energy, industrial, and engineering systems**
 
 ---
 
