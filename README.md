@@ -4,7 +4,7 @@
 
 ### Computer Science Student | AI/ML + Software Engineering
 
-Building **AI/ML systems, software, and automation tools** for real-world problems.
+Building **AI/ML systems, software, and automation tools** for real-world problems
 
 <a href="https://www.linkedin.com/in/narenkaarthik/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
